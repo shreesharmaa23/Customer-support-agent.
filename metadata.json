@@ -1,0 +1,6 @@
+{
+  "name": "Customer Support Agent",
+  "description": "An interactive, multi-agent customer support flow built using Google ADK 2.0 and Gemini 2.5, featuring dynamic routing, FAQ capability, and real-time visual graph debugging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
